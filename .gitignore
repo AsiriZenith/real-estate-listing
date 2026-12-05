@@ -21,3 +21,6 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# Planning docs, AI task files, test screenshots/recordings (local only)
+/docs/
